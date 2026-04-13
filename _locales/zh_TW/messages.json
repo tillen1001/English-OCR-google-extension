@@ -1,0 +1,8 @@
+{
+  "extName": {
+    "message": "OCR 英文單字學習"
+  },
+  "extDescription": {
+    "message": "用 OCR 框選網頁上的英文單字，自動翻譯並收進你的單字卡庫。"
+  }
+}

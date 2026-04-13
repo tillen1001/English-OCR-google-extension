@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="options.css" />
+    <title>設定 - OCR 英文單字學習</title>
+  </head>
+  <body>
+    <main>
+      <h1>設定</h1>
+      <p class="subtitle">輸入你的 AI API Key 以啟用翻譯與例句生成。</p>
+
+      <section class="card">
+        <label class="field">
+          <span>AI 服務</span>
+          <select id="provider">
+            <option value="openai">OpenAI</option>
+            <option value="gemini">Google Gemini</option>
+            <option value="claude">Anthropic Claude</option>
+          </select>
+        </label>
+
+        <label class="field">
+          <span>模型</span>
+          <select id="model"></select>
+        </label>
+
+        <label class="field">
+          <span>API Key</span>
+          <div class="key-row">
+            <input id="api-key" type="password" autocomplete="off" placeholder="貼上你的 API Key" />
+            <button id="toggle-key" type="button" class="ghost">顯示</button>
+          </div>
+        </label>
+
+        <div class="actions">
+          <button id="save" type="button" class="primary">儲存</button>
+          <button id="test" type="button">測試連線</button>
+        </div>
+        <div id="status" class="status"></div>
+      </section>
+
+      <section class="card">
+        <h2>快捷鍵</h2>
+        <p>啟用 OCR 框選的預設快捷鍵為 <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>S</kbd>。</p>
+        <p>
+          想修改？開啟
+          <a href="#" id="open-shortcuts">chrome://extensions/shortcuts</a>
+          進行調整。
+        </p>
+      </section>
+    </main>
+    <script src="options.js"></script>
+  </body>
+</html>

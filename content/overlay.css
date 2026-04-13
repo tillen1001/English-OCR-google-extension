@@ -1,0 +1,151 @@
+/* OCR 框選遮罩與浮層樣式。所有 class 都加 ocrvocab- 前綴避免污染 */
+
+.ocrvocab-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483646;
+  background: rgba(15, 23, 42, 0.25);
+  cursor: crosshair;
+  user-select: none;
+}
+
+.ocrvocab-rect {
+  position: absolute;
+  display: none;
+  border: 2px solid #38bdf8;
+  background: rgba(56, 189, 248, 0.15);
+  box-shadow: 0 0 0 9999px rgba(15, 23, 42, 0.15);
+  pointer-events: none;
+}
+
+.ocrvocab-hint {
+  position: fixed;
+  top: 16px;
+  left: 50%;
+  transform: translateX(-50%);
+  padding: 8px 16px;
+  background: rgba(15, 23, 42, 0.9);
+  color: #f8fafc;
+  border-radius: 999px;
+  font: 13px/1.4 -apple-system, "Segoe UI", system-ui, sans-serif;
+  pointer-events: none;
+}
+
+.ocrvocab-popup {
+  position: fixed;
+  z-index: 2147483647;
+  max-width: 360px;
+  padding: 14px 16px;
+  background: #ffffff;
+  color: #0f172a;
+  border-radius: 12px;
+  box-shadow: 0 12px 32px rgba(15, 23, 42, 0.18), 0 2px 8px rgba(15, 23, 42, 0.08);
+  font: 14px/1.5 -apple-system, "Segoe UI", system-ui, sans-serif;
+  border: 1px solid rgba(15, 23, 42, 0.06);
+}
+
+.ocrvocab-status {
+  padding: 10px 14px;
+  font-size: 13px;
+}
+
+.ocrvocab-status.is-error {
+  background: #fef2f2;
+  color: #b91c1c;
+  border-color: #fecaca;
+}
+
+.ocrvocab-picker-title {
+  font-size: 12px;
+  color: #64748b;
+  margin-bottom: 8px;
+}
+
+.ocrvocab-picker-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  max-width: 320px;
+}
+
+.ocrvocab-chip {
+  appearance: none;
+  border: 1px solid #e2e8f0;
+  background: #f8fafc;
+  color: #0f172a;
+  padding: 6px 12px;
+  border-radius: 999px;
+  font: 13px -apple-system, "Segoe UI", system-ui, sans-serif;
+  cursor: pointer;
+  transition: all 0.15s;
+}
+
+.ocrvocab-chip:hover {
+  background: #38bdf8;
+  border-color: #38bdf8;
+  color: #ffffff;
+}
+
+.ocrvocab-result-head {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.ocrvocab-word {
+  font-size: 20px;
+  font-weight: 700;
+}
+
+.ocrvocab-pos {
+  font-size: 12px;
+  color: #0ea5e9;
+  background: #e0f2fe;
+  padding: 2px 8px;
+  border-radius: 999px;
+}
+
+.ocrvocab-translation {
+  font-size: 15px;
+  color: #0f172a;
+  margin-bottom: 8px;
+}
+
+.ocrvocab-example {
+  font-size: 13px;
+  color: #334155;
+  font-style: italic;
+}
+
+.ocrvocab-example-zh {
+  font-size: 13px;
+  color: #64748b;
+  margin-top: 2px;
+}
+
+.ocrvocab-saved {
+  margin-top: 10px;
+  font-size: 11px;
+  color: #16a34a;
+}
+
+.ocrvocab-close {
+  position: absolute;
+  top: 6px;
+  right: 8px;
+  width: 22px;
+  height: 22px;
+  border: none;
+  background: transparent;
+  font-size: 18px;
+  color: #94a3b8;
+  cursor: pointer;
+  border-radius: 6px;
+  line-height: 1;
+}
+
+.ocrvocab-close:hover {
+  background: #f1f5f9;
+  color: #0f172a;
+}

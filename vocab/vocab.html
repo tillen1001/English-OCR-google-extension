@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="zh-Hant">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="stylesheet" href="vocab.css" />
+    <title>我的單字庫</title>
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <h1>📚 我的單字庫</h1>
+        <div class="meta"><span id="count">0</span> 個單字</div>
+      </div>
+    </header>
+    <main class="container">
+      <div id="empty" class="empty" hidden>
+        <p>還沒有任何單字。</p>
+        <p class="hint">在任何網頁上按 <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>S</kbd> 開始 OCR 框選吧！</p>
+      </div>
+      <div id="grid" class="grid"></div>
+    </main>
+    <script src="vocab.js"></script>
+  </body>
+</html>
